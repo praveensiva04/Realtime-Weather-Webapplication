@@ -1,4 +1,4 @@
-const apikey = "06e4cb233188f531ccec0578397964f4";
+const apikey = "54c9a2ea0d321b2e424fda76d5435a8b"; 
 
 // const city = document.querySelector(".search input").value;
 const searchBox = document.querySelector('.search input');
